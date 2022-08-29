@@ -186,7 +186,61 @@ auditOrganization | String | 审计组织
 5 | codeHash | String | 合约代码哈希
 6 | nonce | String | 账户交易数量或者创建合约序号
 
+#### 三.DeFi项目信息DWD
 
+序号 | 模块 | 字段 | 类型 | 描述
+-- | -- | -- | -- | --
+1 | 基础属性 | id | String | 项目id
+2 | name | String | 项目名称
+3 | category | String | 项目类别
+4 | secondCategory | String | 二级分类（主要是DEX类项目）
+5 | underlyingAsset | String | 原生资产（主要是锚定资产）
+6 | locked | Long | 锁仓量，单位美元
+7 | lockedRate | Double | 锁仓占比
+8 | logoUrl | String | 图片url
+9 | website | String | 官网链接
+10 | tokenSymbol | String | 平台币symbol
+11 | tokenAddress | String | 平台币合约地址
+12 | tokenPrice | Double | 平台币价格
+13 | releaseTime | Long | 发布时间
+14 | logoUrl | String | 图片url
+15 | location | String | 所在地
+16 | description | String | 项目描述
+17 | poster | String | 海报
+18 | movie | String | 视频链接
+19 | twitter | String | twitter群
+20 | discard | String | discard群
+21 | telegram | String | telegram群
+22 | github | String | github链接
+23 | auditOrganization | String | 审计组织
+
+#### 四.DeFi项目信息DWD
+
+序号 | 模块 | 字段 | 类型 | 描述
+-- | -- | -- | -- | --
+1 | 基础属性 | id | String | 项目id
+2 | name | String | 项目名称
+3 | category | String | 项目类别
+4 | secondCategory | String | 二级分类（主要是DEX类项目）
+5 | underlyingAsset | String | 原生资产（主要是锚定资产）
+6 | locked | Long | 锁仓量，单位美元
+7 | lockedRate | Double | 锁仓占比
+8 | logoUrl | String | 图片url
+9 | website | String | 官网链接
+10 | tokenSymbol | String | 平台币symbol
+11 | tokenAddress | String | 平台币合约地址
+12 | tokenPrice | Double | 平台币价格
+13 | releaseTime | Long | 发布时间
+14 | logoUrl | String | 图片url
+15 | location | String | 所在地
+16 | description | String | 项目描述
+17 | poster | String | 海报
+18 | movie | String | 视频链接
+19 | twitter | String | twitter群
+20 | discard | String | discard群
+21 | telegram | String | telegram群
+22 | github | String | github链接
+23 | auditOrganization | String | 审计组织
 
 
 
