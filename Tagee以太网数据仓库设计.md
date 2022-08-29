@@ -346,4 +346,25 @@ auditOrganization | String | 审计组织
 #### 三.账户信息 主题DWS
 <img width="350" alt="image" src="https://user-images.githubusercontent.com/111756902/187117355-d8e95572-9aa7-4d98-b73d-48735f90ad73.png">
 
+序号 | 模块 | 字段 | 类型 | 描述 |  
+-- | -- | -- | -- | -- | --
+1 | 基础属性 | address | String | 地址哈希 | 主键
+2 | balance | Double | 余额 |  
+3 | totalSentSat | Boolean | 是否为coinbase交易 |  
+4 | storageRoot | String | 账户数据，默认为空 |  
+5 | codeHash | String | 合约代码哈希 |  
+6 | nonce | String | 账户交易数量或者创建合约序号 |  
+7 | 交易信息 | totalRecievedSat | String | 总接收量（最小精度） | 近1/7/14/30/60/90/180/360/累计
+8 | totalRecieved | Integer | 总接收量
+9 | totalSent | Integer | 总发送量
+10 | txCount | Long | 参与交易数量
+11 | tags | Array | 标签数组
+12 | unconfirmedTxCount | Boolean | 未确认交易数量
+13 | unconfirmedReceivedSat | Long | 未确认接收量（最小精度）
+14 | unconfirmedSentSat | Long | 未确认发送量（最小精度）
+15 | unspentTxCount | Long | 未花费交易数量
+16 | firstTransactionTime | Long | 第一次交易时间 |  
+17 | lastTransactionTime | Long | 最后一次交易时间 |  
+18 | 标签 | isActice | Boolean | 是否活跃 |  
+
 
