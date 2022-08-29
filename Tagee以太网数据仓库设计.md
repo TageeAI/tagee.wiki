@@ -242,6 +242,64 @@ auditOrganization | String | 审计组织
 22 | github | String | github链接
 23 | auditOrganization | String | 审计组织
 
+### 轻度汇总dws
 
+#### 一.区块数据block - DWS
+<img width="621" alt="image" src="https://user-images.githubusercontent.com/111756902/187116882-e9a40637-ec77-473e-98bc-88b8bccd0cc3.png">
+</br>
+序号 | 模块 | 字段 | 类型 | 描述
+-- | -- | -- | -- | --
+1 | 基础属性 | number | int | 区块号。当这个区块处于pending将会返回null。
+2 | hash | String | 区块的哈希串。当这个区块处于pending将会返回null。
+3 | nonce | String | 字符串，8字节。POW生成的哈希。当这个区块处于pending将会返回null。
+4 | sha3Uncles | String | 字符串，32字节。叔区块的哈希值。
+5 | logsBloom | String | 字符串，区块日志的布隆过滤器9。当这个区块处于pending将会返回null。
+6 | transactionsRoot | String | 字符串，32字节，区块的交易前缀树的根。
+7 | stateRoot | String | 字符串，32字节。区块的最终状态前缀树的根。
+8 | miner | String | 字符串，20字节。这个区块获得奖励的矿工。
+9 | difficulty | bigint | BigNumber类型。当前块的难度，整数。
+10 | totalDifficulty | bigint | BigNumber类型。区块链到当前块的总难度，整数。
+11 | extraData | String | 字符串。当前块的extra data字段。
+12 | size | int | Number。当前这个块的字节大小。
+13 | gasLimit | int | Number，当前区块允许使用的最大gas。
+14 | gasUsed | bigint | 当前区块累计使用的总的gas。
+15 | timestamp | bigint | Number。区块打包时的unix时间戳。
+16 | transactions | Array | 数组。交易对象。或者是32字节的交易哈希。
+17 | uncles | Array | 数组。叔哈希的数组。
+18 | 父区块信息 | parentHash | String | 字符串，32字节的父区块的哈希值。
+19 | parentNumber | int | 区块号。当这个区块处于pending将会返回null。
+20 | parentNonce | String | 字符串，8字节。POW生成的哈希。当这个区块处于pending将会返回null。
+21 | parentMiner | String | 字符串，20字节。这个区块获得奖励的矿工。
+22 | parentDifficulty | bigint | BigNumber类型。当前块的难度，整数。
+23 | parentTotalDifficulty | bigint | BigNumber类型。区块链到当前块的总难度，整数。
+24 | parentSize | int | Number。当前这个块的字节大小。
+25 | parentTimestamp | bigint | Number。区块打包时的unix时间戳。
+26 | 交易信息 | transactionCount | Integer | 交易数
+27 | wintnessCount | Integer | 隔离见证交易数量
+28 | inputsCount | Integer | vin 数量
+29 | outputsCount | Integer | vout 数量
+30 | inputsValueSat | Long | 输入总量，单位 satoshi
+31 | inputsValue | Double | 输入总量
+32 | outputsValueSat | Long | 输出总量，单位 satoshi
+33 | outputsValue | Double | 输出总量
+34 | 费用信息 | reward | Long | 挖矿奖励，单位 satoshi
+35 | fee | Long | 费用，单位 satoshi
+36 | feePerKbyte | Long | 每 K 字节费用，单位 satoshi
+37 | feePerKwu | Long | 每 K 重量单位费用，单位 satoshi
+38 | blockReward | Long | 总奖励，单位 satoshi
+38 | 周期交易信息 | transactionCount | Integer | 近1/7/14/30/60/90/180/360/累计天 交易数
+38 | wintnessCount | Integer | 近1/7/14/30/60/90/180/360/累计天 隔离见证交易数量
+38 | inputsCount | Integer | 近1/7/14/30/60/90/180/360/累计天 vin 数量
+38 | outputsCount | Integer | 近1/7/14/30/60/90/180/360/累计天 vout 数量
+38 | inputsValueSat | Long | 近1/7/14/30/60/90/180/360/累计天 输入总量，单位 satoshi
+38 | inputsValue | Double | 近1/7/14/30/60/90/180/360/累计天 输入总量
+38 | outputsValueSat | Long | 近1/7/14/30/60/90/180/360/累计天 输出总量，单位 satoshi
+38 | outputsValue | Double | 近1/7/14/30/60/90/180/360/累计天 输出总量
+38 | 时间事件 | firstTranTime | String | 区块首次交易时间
+38 | lastTranTime | String | 区块最后一次交易时间
+38 | 地址 | tranAdressCount | Integer | 交易地址数
+38 | activeAdressCount | Integer | 活跃地址数
+
+#### 二.交易数据transactions 主题DWS
 
 
