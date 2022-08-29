@@ -246,7 +246,7 @@ auditOrganization | String | 审计组织
 
 #### 一.区块数据block - DWS
 <img width="621" alt="image" src="https://user-images.githubusercontent.com/111756902/187116882-e9a40637-ec77-473e-98bc-88b8bccd0cc3.png">
-</br>
+
 序号 | 模块 | 字段 | 类型 | 描述
 -- | -- | -- | -- | --
 1 | 基础属性 | number | int | 区块号。当这个区块处于pending将会返回null。
