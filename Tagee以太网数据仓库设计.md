@@ -301,5 +301,49 @@ auditOrganization | String | 审计组织
 38 | activeAdressCount | Integer | 活跃地址数
 
 #### 二.交易数据transactions 主题DWS
+<img width="415" alt="image" src="https://user-images.githubusercontent.com/111756902/187117227-d87f44ff-ffba-4318-98b5-cf7599b614f9.png">
+
+序号 | 模块 | 字段 | 类型 | 描述 |  
+-- | -- | -- | -- | -- | --
+1 | 基础属性 | hash | String | 交易hash | 主键
+2 | time | DATETIME | 交易时间 |  
+3 | lockTime | BIGINT | 交易锁定时间 |  
+4 | confirmations | INT | 确认次数 |  
+5 | index | Long | 交易索引 |  
+6 | coinbase | Boolean | 是否为coinbase交易 |  
+7 | size | Integer | 交易大小 |  
+8 | version | Long | 版本 |  
+9 | doubleSpend | Boolean | 是否双花 |  
+10 | to | String | 交易接收者地址 |  
+11 | realTransferValue | Double | 实际交易金额 |  
+12 | value | Double | 交易附带的货币量 |  
+13 | transactionFee | Long | 费用, 单位 satoshi |  
+14 | gasPrice | Double | 交易发起者配置的gas价格，单位是wei。 |  
+15 | gas | Double | 交易发起者提供的gas。. |  
+16 | status | String | 交易状态：成功或者pending |  
+17 | input | String | 交易附带的数据 |  
+18 | 块信息 | blockHash | String | 交易所在区块hash |  
+19 | blocknumber | int | 区块号。当这个区块处于pending将会返回null。 |  
+20 | blockminer | String | 字符串，20字节。这个区块获得奖励的矿工。 |  
+21 | blockdifficulty | bigint | BigNumber类型。当前块的难度，整数。 |  
+22 | blocktotalDifficulty | bigint | BigNumber类型。区块链到当前块的总难度，整数。 |  
+23 | size | int | Number。当前这个块的字节大小。 |  
+24 | gasLimit | int | Number，当前区块允许使用的最大gas。 |  
+25 | gasUsed | bigint | 当前区块累计使用的总的gas。 |  
+26 | timestamp | bigint | Number。区块打包时的unix时间戳。 |  
+27 | 账号信息 | from | String | 交易发起者地址 |  
+28 | fromBalance | Double | 余额 |  
+29 | to | String | 交易接收者地址 |  
+30 | toBalance | Double | 余额 |  
+31 | 交易输入输出 | inputsCount | Integer | vin 数量 |  
+32 | inputsValue | Double | 输入总量 |  
+33 | inputsValueSat | Long | 输入总量，单位 satoshi |  
+34 | outputsCount | Integer | vout 数量 |  
+35 | outputsValue | Double | 输出总量 |  
+36 | outputsValueSat | Long | 输出总量，单位 satoshi |  
+37 | 标签 | isBigAmount | Boolean | 是否大额交易 |  
+
+#### 三.账户信息 主题DWS
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/111756902/187117355-d8e95572-9aa7-4d98-b73d-48735f90ad73.png">
 
 
