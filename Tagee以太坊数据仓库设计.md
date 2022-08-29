@@ -11,11 +11,11 @@
 架构采取极简的数据层级，提升数据复用性，让公共的指标沉淀起来，开放到web3公民。
 ### 架构说明
 #### 层级说明
-ODS: Operational Data Store，操作型数据，属于源数据层，指结构与源系统基本保持一致的增量或者全量数据。 </br>
-DWD:Data Warehouse Detail，数据仓库明细层数据。</br>
-DWS:Data Warehouse Summary，数据仓库汇总层数据。</br>
-DIM:Dimension，维度层数据。</br>
-DM:Data Mart，数据集市层数据。</br>
+ODS: Operational Data Store，操作型数据，属于源数据层，指结构与源系统基本保持一致的增量或者全量数据。   
+DWD:Data Warehouse Detail，数据仓库明细层数据。  
+DWS:Data Warehouse Summary，数据仓库汇总层数据。  
+DIM:Dimension，维度层数据。  
+DM:Data Mart，数据集市层数据。  
 
 
 ***
