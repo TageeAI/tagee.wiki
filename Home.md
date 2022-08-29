@@ -83,6 +83,6 @@ totalSentSat | Boolean | 是否为coinbase交易
 storageRoot | String | 账户数据，默认为空
 codeHash | String | 合约代码哈希
 nonce | String | 账户交易数量或者创建合约序号
-
+      六.
 
 
