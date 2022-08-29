@@ -83,6 +83,34 @@ totalSentSat | Boolean | 是否为coinbase交易
 storageRoot | String | 账户数据，默认为空
 codeHash | String | 合约代码哈希
 nonce | String | 账户交易数量或者创建合约序号
-      六.
+      六.DeFi项目信息
+
+字段 | 类型 | 描述
+-- | -- | --
+id | String | 项目id
+name | String | 项目名称
+category | String | 项目类别
+secondCategory | String | 二级分类（主要是DEX类项目）
+underlyingAsset | String | 原生资产（主要是锚定资产）
+locked | Long | 锁仓量，单位美元
+lockedRate | Double | 锁仓占比
+logoUrl | String | 图片url
+website | String | 官网链接
+tokenSymbol | String | 平台币symbol
+tokenAddress | String | 平台币合约地址
+tokenPrice | Double | 平台币价格
+releaseTime | Long | 发布时间
+logoUrl | String | 图片url
+location | String | 所在地
+description | String | 项目描述
+poster | String | 海报
+movie | String | 视频链接
+twitter | String | twitter群
+discard | String | discard群
+telegram | String | telegram群
+github | String | github链接
+auditOrganization | String | 审计组织
+
+
 
 
