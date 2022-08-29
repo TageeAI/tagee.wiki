@@ -36,3 +36,53 @@ timestamp | bigint | Number。区块打包时的unix时间戳。
 transactions | Array | 数组。交易对象。或者是32字节的交易哈希。
 uncles | Array | 数组。叔哈希的数组。
 
+     二.交易数据transactions 
+
+字段 | 类型 | 描述
+-- | -- | --
+hash | String | 交易hash
+time | DATETIME | 交易时间
+lockTime | BIGINT | 交易锁定时间
+confirmations | INT | 确认次数
+blockHash | String | 交易所在区块hash
+index | Long | 交易索引
+coinbase | Boolean | 是否为coinbase交易
+size | Integer | 交易大小
+version | Long | 版本
+doubleSpend | Boolean | 是否双花
+from | String | 交易发起者地址
+to | String | 交易接收者地址
+value | Double | 交易附带的货币量
+transactionFee | Long | 费用, 单位 satoshi
+gasPrice | Double | 交易发起者配置的gas价格，单位是wei。
+gas | Double | 交易发起者提供的gas。.
+input | String | 交易附带的数据
+
+    三.交易UTXO-Input
+字段 | 类型 | 描述
+-- | -- | --
+hash | String | 交易hash
+address | String | 账户地址
+amount | double | 交易金额 ,会到小数后18位
+if_coinbase | Boolean | 是否为coinbase交易
+out_order_num | int | 输出的次序
+pre_out_txid | String | 输出的次序
+     四.交易UTXO-output
+字段 | 类型 | 描述
+-- | -- | --
+hash | String | 交易hash
+address | String | 账户地址
+amount | double | 交易金额 ,会到小数后18位
+order_num | int | 输出的次序
+      五.账户信息
+字段 | 类型 | 描述
+-- | -- | --
+address | String | 地址哈希
+balance | Double | 余额
+totalSentSat | Boolean | 是否为coinbase交易
+storageRoot | String | 账户数据，默认为空
+codeHash | String | 合约代码哈希
+nonce | String | 账户交易数量或者创建合约序号
+
+
+
